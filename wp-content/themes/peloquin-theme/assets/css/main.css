@@ -1699,3 +1699,11 @@ body { font-size: 17px; }
 .single-post .article-content p,
 .single-post .article-content li { color: var(--ink-3); font-size: 1.05rem; line-height: 1.7; }
 .single-post .page-hero h1 { color: var(--cream) !important; font-family: var(--font) !important; }
+
+/* Static-site spacing for former Elementor article content (Elementor CSS no longer served) */
+.elementor-widget-text-editor p,.elementor-widget-theme-post-content p{margin:0 0 1em;}
+.elementor-widget-heading h2,.elementor-widget-heading h3,.elementor-widget-heading h4{margin:1.6em 0 .5em;}
+.elementor-widget-text-editor ol,.elementor-widget-text-editor ul{margin:0 0 1em 1.4em;}
+.elementor-widget-text-editor li p:empty{display:none;}
+.elementor-widget-image img{max-width:100%;height:auto;}
+.elementor-widget{margin-bottom:.4em;}
