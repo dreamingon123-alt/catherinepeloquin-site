@@ -336,6 +336,121 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </section>
 
 <!-- ONE NEXT STEP: BOOK A CALL (quiz on hold 2026-12-19, moving to MailerLite) -->
+<!-- PRESSURE PATTERN QUIZ (rebuilt 2026-12-20: posts straight to MailerLite form 207326566273779691, no Zapier) -->
+<section class="ppq-section" id="quiz">
+<style>
+.ppq-section{background:var(--sage,#efffe1);padding:64px 0;}
+.ppq{max-width:680px;margin:0 auto;background:#fff;border-radius:16px;padding:36px 32px;box-shadow:0 2px 14px rgba(0,0,0,.06);}
+.ppq .ppq-bar{height:4px;background:var(--line,#e4e4e0);border-radius:4px;margin-bottom:24px;overflow:hidden;}
+.ppq .ppq-bar span{display:block;height:100%;width:0;background:var(--deep-green,#017d61);transition:width .3s;}
+.ppq .ppq-step{display:none;}
+.ppq .ppq-step.active{display:block;}
+.ppq .ppq-sub{font-size:13px;letter-spacing:1.2px;text-transform:uppercase;color:var(--deep-green,#017d61);font-weight:600;margin:0 0 8px;}
+.ppq .ppq-q{font-size:22px;line-height:1.35;font-weight:700;color:var(--charcoal,#2d2d2d);margin:0 0 20px;}
+.ppq .ppq-opt{display:block;width:100%;text-align:left;background:var(--paper,#fbfaf4);border:1.5px solid var(--line,#e4e4e0);border-radius:12px;padding:14px 18px;margin:0 0 10px;font:inherit;font-size:16px;line-height:1.45;color:var(--charcoal,#2d2d2d);cursor:pointer;}
+.ppq .ppq-opt:hover,.ppq .ppq-opt:focus{border-color:var(--deep-green,#017d61);outline:none;}
+.ppq .ppq-result h3{font-size:24px;color:#014b3a;margin:0 0 12px;}
+.ppq .ppq-result p{font-size:16px;line-height:1.6;margin:0 0 14px;}
+.ppq label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px;}
+.ppq input[type=email],.ppq textarea{width:100%;box-sizing:border-box;border:1.5px solid var(--line,#e4e4e0);border-radius:10px;padding:12px 14px;font:inherit;font-size:16px;}
+.ppq textarea{min-height:80px;resize:vertical;}
+.ppq .ppq-note{font-size:13px;line-height:1.5;color:#6b6b6b;margin:10px 0 0;}
+.ppq .ppq-actions{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;}
+.ppq .ppq-back{background:none;border:0;color:#6b6b6b;text-decoration:underline;cursor:pointer;font:inherit;font-size:14px;padding:0;}
+.ppq .ppq-err{color:#b3261e;font-size:14px;margin:8px 0 0;display:none;}
+</style>
+<div class="wrap">
+<div class="ppq" aria-live="polite">
+  <div class="ppq-bar"><span id="ppq-bar"></span></div>
+
+  <div class="ppq-step active" data-step="1">
+    <p class="ppq-sub">Question 1 of 2 &middot; In the moment</p>
+    <p class="ppq-q">Recall that moment under pressure. What did your body do first?</p>
+    <button type="button" class="ppq-opt" data-q="1" data-p="dim">My mind went blank. I shrink and go quiet, with nothing to say.</button>
+    <button type="button" class="ppq-opt" data-q="1" data-p="surge">I reacted fast. I either came on too strong or couldn&rsquo;t stop explaining myself.</button>
+    <button type="button" class="ppq-opt" data-q="1" data-p="hold">I looked composed and said the right things, but my body was somewhere else. I even held my breath.</button>
+    <button type="button" class="ppq-opt" data-q="1" data-p="guard">I read the room and protect myself. I smile, I adapt, I say yes when I want to say no.</button>
+    <button type="button" class="ppq-opt" data-q="1" data-p="adapt">I handle most situations. I stay with the pressure and keep responding.</button>
+  </div>
+
+  <div class="ppq-step" data-step="2">
+    <p class="ppq-sub">Question 2 of 2 &middot; Afterward</p>
+    <p class="ppq-q">And afterward, how did you come back from it?</p>
+    <button type="button" class="ppq-opt" data-q="2" data-p="surge">I was still revved and overthinking it an hour later.</button>
+    <button type="button" class="ppq-opt" data-q="2" data-p="dim">Afterward I thought of everything I should have said.</button>
+    <button type="button" class="ppq-opt" data-q="2" data-p="guard">I couldn&rsquo;t settle until everyone else did.</button>
+    <button type="button" class="ppq-opt" data-q="2" data-p="hold">Afterward I was completely exhausted, still carrying the tension.</button>
+    <button type="button" class="ppq-opt" data-q="2" data-p="adapt">I reset cleanly and moved on without dragging it with me.</button>
+    <button type="button" class="ppq-back" data-back="1">&larr; Back</button>
+  </div>
+
+  <div class="ppq-step ppq-result" data-step="3">
+    <p class="ppq-sub">Your Pressure Pattern</p>
+    <h3 id="ppq-title"></h3>
+    <p id="ppq-body"></p>
+    <p><strong>Get three tips for this pattern in your inbox</strong>, plus what retraining it looks like.</p>
+    <form id="ppq-form" novalidate>
+      <label for="ppq-email">Email</label>
+      <input type="email" id="ppq-email" required autocomplete="email" placeholder="you@company.com">
+      <label for="ppq-moment">What was the moment? <span style="font-weight:400;color:#6b6b6b;">(optional)</span></label>
+      <textarea id="ppq-moment" maxlength="500"></textarea>
+      <p class="ppq-err" id="ppq-err">Please enter a valid email address.</p>
+      <div class="ppq-actions">
+        <button type="submit" class="btn btn-primary" style="background:var(--deep-green);color:var(--cream);">Send my result</button>
+        <button type="button" class="ppq-back" data-back="1">Start again</button>
+      </div>
+      <p class="ppq-note">You will receive your Pressure Pattern and my newsletter from hello@catherinepeloquin.com. Unsubscribe any time.</p>
+      <p class="ppq-note">Your data: your answers are stored with MailerLite (EU). What you write about your moment is read by me only and never used for marketing.</p>
+    </form>
+  </div>
+
+  <div class="ppq-step ppq-result" data-step="4">
+    <p class="ppq-sub">Sent</p>
+    <h3>Check your inbox in the next few minutes.</h3>
+    <p>Your result and three tips are on their way from hello@catherinepeloquin.com. Just hit reply and share your challenge or communication goals.</p>
+    <div class="ppq-actions"><a class="btn btn-primary" href="https://calendly.com/cat-quin-ch/15" style="background:var(--deep-green);color:var(--cream);">Book a 15-minute call</a></div>
+  </div>
+</div>
+</div>
+<script>
+(function(){
+  var P={
+    surge:["Surge","Everything speeds up. Breathing gets fast and shallow, the body tightens, and the words come out before you have chosen them. The moment ends, but the body stays revved. That is why you are still replaying it an hour later."],
+    guard:["Guard","On the outside you look calm. Underneath, the body braces: jaw, shoulders and neck stay tight, even after the meeting is over. Your attention goes to everyone else first. Managing the room, and yourself, runs in the background all day, and it drains your energy."],
+    hold:["Hold","Breathing goes shallow or stops. The body holds still. From the outside it looks like calm. Holding and containing this tension is exhausting, and it drains your energy."],
+    dim:["Dim","Energy drops. The mind goes blank and the words don't come. From the outside it can look like calm, but it is the body going quiet. Coming back takes time, which is why the right words arrive afterward."],
+    adapt:["Adapt","Breathing stays steady. The body rises to meet the moment, then settles quickly and completely. That recovery, not the absence of a reaction, is what makes this pattern."]
+  };
+  var root=document.getElementById('quiz'); if(!root) return;
+  var a={}, bar=document.getElementById('ppq-bar');
+  function show(n){ root.querySelectorAll('.ppq-step').forEach(function(s){s.classList.toggle('active', s.getAttribute('data-step')==n);}); bar.style.width=({1:'10%',2:'50%',3:'85%',4:'100%'})[n]; }
+  root.querySelectorAll('.ppq-opt').forEach(function(b){ b.addEventListener('click',function(){
+    a['q'+b.getAttribute('data-q')]=b.getAttribute('data-p');
+    if(b.getAttribute('data-q')==='1'){ show(2); return; }
+    var p=P[a.q1]; document.getElementById('ppq-title').textContent='Your answers point to the '+p[0]+' pattern';
+    document.getElementById('ppq-body').textContent=p[1]; show(3);
+  });});
+  root.querySelectorAll('[data-back]').forEach(function(b){ b.addEventListener('click',function(){ a={}; show(1); }); });
+  document.getElementById('ppq-form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var em=document.getElementById('ppq-email').value.trim(), err=document.getElementById('ppq-err');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){ err.style.display='block'; return; } err.style.display='none';
+    var fd=new FormData();
+    fd.append('fields[email]',em);
+    fd.append('fields[quiz_dominant_pattern]',a.q1);
+    fd.append('fields[quiz_secondary_pattern]',a.q2===a.q1?'':a.q2);
+    fd.append('fields[quiz_challenge_description]',document.getElementById('ppq-moment').value.trim());
+    fd.append('ml-submit','1'); fd.append('anticsrf','true');
+    var btn=this.querySelector('button[type=submit]'); btn.disabled=true; btn.textContent='Sending...';
+    fetch('https://assets.mailerlite.com/jsonp/2403360/forms/207326566273779691/subscribe',{method:'POST',body:fd,mode:'no-cors'})
+      .then(function(){ show(4); if(window.gtag){gtag('event','quiz_submit',{pattern:a.q1});} })
+      .catch(function(){ btn.disabled=false; btn.textContent='Send my result'; err.textContent='Something went wrong. Please try again or email hello@catherinepeloquin.com.'; err.style.display='block'; });
+  });
+  show(1);
+})();
+</script>
+</section>
+
 <section class="cta-band cta-band--mint">
   <div class="wrap">
     <div class="cta-band-inner">
