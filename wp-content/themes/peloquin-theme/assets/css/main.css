@@ -1707,3 +1707,18 @@ body { font-size: 17px; }
 .elementor-widget-text-editor li p:empty{display:none;}
 .elementor-widget-image img{max-width:100%;height:auto;}
 .elementor-widget{margin-bottom:.4em;}
+
+/* Laptop widths: tighten the menu so "Make an appointment" is never cut off (24 Dec 2026) */
+@media (min-width: 1001px) and (max-width: 1360px) {
+  .site-header .nav-inner { gap: 20px; }
+  .site-header .nav-links { gap: 16px; }
+  .site-header .nav-links > li > a { font-size: .85rem; }
+}
+@media (min-width: 1001px) and (max-width: 1180px) {
+  .site-header .wrap { padding-left: 24px; padding-right: 24px; }
+  .site-header .nav-inner { gap: 12px; }
+  .site-header .nav-links { gap: 10px; }
+  .site-header .nav-links > li > a { font-size: .78rem; }
+  .site-header .nav-book { padding-left: 14px; padding-right: 14px; font-size: .78rem; }
+  .site-header .nav-logo img { height: 32px !important; }
+}
