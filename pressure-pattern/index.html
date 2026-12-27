@@ -23,7 +23,6 @@
 	<!-- / Yoast SEO plugin. -->
 
 
-<link rel='dns-prefetch' href='https://fonts.googleapis.com/' />
 <style id="wp-img-auto-sizes-contain-inline-css">
 img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=wp-img-auto-sizes-contain-inline-css */
@@ -45,7 +44,6 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=global-styles-inline-css */
 </style>
 <link rel='stylesheet' id='cmplz-general-css' href='/wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.min.css' media='all' />
-<link rel='stylesheet' id='peloquin-fonts-css' href='https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600;1,700&#038;display=swap' media='all' />
 <link rel='stylesheet' id='peloquin-main-css' href='/wp-content/themes/peloquin-theme/assets/css/main.css' media='all' />
 <link rel='stylesheet' id='cmplz-banner-1-optin-css' href='/wp-content/uploads/complianz/css/banner-1-optin.css' media='all' />
 <link rel='stylesheet' id='elementor-gf-local-opensans-css' href='/wp-content/uploads/elementor/google-fonts/css/opensans.css' media='all' />
@@ -117,17 +115,9 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <link rel="apple-touch-icon" href="../wp-content/uploads/CP_favicon.png" />
 <meta name="msapplication-TileImage" content="https://catherinepeloquin.com/wp-content/uploads/CP_favicon.png" />
 
-<!-- MailerLite Universal -->
-<script type="text/plain" data-service="MailerLite" data-category="marketing">
-    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
-    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
-    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
-    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
-    ml('account', '2403360');
-</script>
-<!-- End MailerLite Universal -->
 <style>.pq-at::before{content:"\0040"}</style></head>
 <body data-cmplz=1 class="wp-singular page-template page-template-page-pressure-pattern page-template-page-pressure-pattern-php page page-id-6972 wp-custom-logo wp-theme-peloquin-theme elementor-default elementor-kit-2081 elementor-page elementor-page-6972">
+<nav aria-label="Skip"><a class="skip-link" href="#main">Skip to content</a></nav>
 
 <header class="site-header">
   <div class="wrap">
@@ -172,14 +162,14 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </ul>
       <a class="nav-book nav-book--stacked" href="/book-an-appointment/"><span class="nav-book-main">Make an appointment</span><span class="nav-book-sub">Contact</span></a>
 
-      <button class="nav-toggle" aria-label="Open menu"
-              onclick="this.closest('nav').classList.toggle('menu-open'); this.closest('nav').querySelector('.nav-links').classList.toggle('open');">
+      <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
       </button>
 
     </nav>
   </div>
 </header>
+<main id="main" tabindex="-1">
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://catherinepeloquin.com/#organization", "name": "Performance Under Pressure", "url": "https://catherinepeloquin.com", "address": {"@type": "PostalAddress", "streetAddress": "Rosenbergstrasse 1", "addressLocality": "Zug", "addressCountry": "CH"}, "legalName": "Catherine Peloquin Consulting & Coaching"}, {"@type": "Person", "@id": "https://catherinepeloquin.com/#catherine", "name": "Catherine Peloquin", "jobTitle": "Leadership Development, Communications, and Change Professional, and Executive Coach", "worksFor": {"@id": "https://catherinepeloquin.com/#organization"}, "areaServed": "Zug, Zurich, Switzerland", "sameAs": ["https://www.linkedin.com/in/catherinepeloquin/", "https://emr.ch/de/therapeut/catherine.peloquin", "https://asca.ch/therapeutes-asca/detail-du-therapeute/Catherine-Peloquin_628797/", "https://portal.traumahealing.org/s/searchdirectory?id=a2FVv0000008sOD", "https://anft.earth/guide-directory/forestbathingswitzerland"]}, {"@type": "WebPage", "@id": "https://catherinepeloquin.com/pressure-pattern/#webpage", "url": "https://catherinepeloquin.com/pressure-pattern/", "name": "That wasn't me. That wasn&rsquo;t me?", "isPartOf": {"@id": "https://catherinepeloquin.com/#organization"}, "about": {"@id": "https://catherinepeloquin.com/#catherine"}}]}</script>
 
@@ -339,7 +329,10 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 .ppq .ppq-sub{font-size:13px;letter-spacing:1.2px;text-transform:uppercase;color:var(--deep-green,#017d61);font-weight:600;margin:0 0 8px;}
 .ppq .ppq-q{font-size:22px;line-height:1.35;font-weight:700;color:var(--charcoal,#2d2d2d);margin:0 0 20px;}
 .ppq .ppq-opt{display:block;width:100%;text-align:left;background:var(--paper,#fbfaf4);border:1.5px solid var(--line,#e4e4e0);border-radius:12px;padding:14px 18px;margin:0 0 10px;font:inherit;font-size:16px;line-height:1.45;color:var(--charcoal,#2d2d2d);cursor:pointer;}
-.ppq .ppq-opt:hover,.ppq .ppq-opt:focus{border-color:var(--deep-green,#017d61);outline:none;}
+.ppq .ppq-opt:hover,.ppq .ppq-opt:focus{border-color:var(--deep-green,#017d61);}
+.ppq .ppq-check{display:flex;gap:10px;align-items:flex-start;font-weight:400;line-height:1.5;}
+.ppq .ppq-check input{flex:0 0 auto;width:20px;height:20px;margin:1px 0 0;accent-color:var(--deep-green,#017d61);}
+.ppq [tabindex="-1"]:focus{outline:none;}
 .ppq .ppq-result h3{font-size:24px;color:#014b3a;margin:0 0 12px;}
 .ppq .ppq-result p{font-size:16px;line-height:1.6;margin:0 0 14px;}
 .ppq label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px;}
@@ -351,7 +344,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 .ppq .ppq-err{color:#b3261e;font-size:14px;margin:8px 0 0;display:none;}
 </style>
 <div class="wrap">
-<div class="ppq" aria-live="polite">
+<div class="ppq">
   <div class="ppq-bar"><span id="ppq-bar"></span></div>
 
   <div class="ppq-step active" data-step="1">
@@ -382,16 +375,17 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     <p><strong>Get three tips for this pattern in your inbox</strong>, plus what retraining it looks like.</p>
     <form id="ppq-form" novalidate>
       <label for="ppq-email">Email</label>
-      <input type="email" id="ppq-email" required autocomplete="email" placeholder="you@company.com">
+      <input type="email" id="ppq-email" required aria-describedby="ppq-err" autocomplete="email" placeholder="you@company.com">
       <label for="ppq-moment">What was the moment? <span style="font-weight:400;color:#6b6b6b;">(optional)</span></label>
       <textarea id="ppq-moment" maxlength="500"></textarea>
-      <p class="ppq-err" id="ppq-err">Please enter a valid email address.</p>
+      <label class="ppq-check"><input type="checkbox" id="ppq-ok" required aria-describedby="ppq-err"> <span>I agree that Catherine Peloquin stores my email, my answers, and what I write here to send me my result. This can include information about my health. <a href="/privacy-policy/">Privacy Policy</a></span></label>
+      <label class="ppq-check"><input type="checkbox" id="ppq-news"> <span>Also send me the newsletter. I can unsubscribe any time. (optional)</span></label>
+      <p class="ppq-err" id="ppq-err" role="alert">Please enter a valid email address.</p>
       <div class="ppq-actions">
         <button type="submit" class="btn btn-primary" style="background:var(--deep-green);color:var(--cream);">Send my result</button>
         <button type="button" class="ppq-back" data-back="1">Start again</button>
       </div>
-      <p class="ppq-note">You will receive your Pressure Pattern and my newsletter from <a href="#" data-pq="==QbvNmLulWdx9GblBXZulmclhGdhNGQvxGblhmOvRHbpFWb" class="pq-mail">hello<span class="pq-at"></span>catherinepeloquin.com</a>. Unsubscribe any time.</p>
-      <p class="ppq-note">Your data: your answers are stored with MailerLite (EU). What you write about your moment is read by me only and never used for marketing.</p>
+      <p class="ppq-note">You will receive your Pressure Pattern from <a href="#" data-pq="==QbvNmLulWdx9GblBXZulmclhGdhNGQvxGblhmOvRHbpFWb" class="pq-mail">hello<span class="pq-at"></span>catherinepeloquin.com</a>.</p>
     </form>
   </div>
 
@@ -413,8 +407,9 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     adapt:["Adapt","Breathing stays steady. The body rises to meet the moment, then settles quickly and completely. That recovery, not the absence of a reaction, is what makes this pattern."]
   };
   var root=document.getElementById('quiz'); if(!root) return;
-  var a={}, bar=document.getElementById('ppq-bar');
-  function show(n){ root.querySelectorAll('.ppq-step').forEach(function(s){s.classList.toggle('active', s.getAttribute('data-step')==n);}); bar.style.width=({1:'10%',2:'50%',3:'85%',4:'100%'})[n]; }
+  var started=false, a={}, bar=document.getElementById('ppq-bar');
+  function show(n){ root.querySelectorAll('.ppq-step').forEach(function(s){s.classList.toggle('active', s.getAttribute('data-step')==n);}); bar.style.width=({1:'10%',2:'50%',3:'85%',4:'100%'})[n];
+    if(started){ var h=root.querySelector('.ppq-step.active .ppq-q, .ppq-step.active h3'); if(h){ h.setAttribute('tabindex','-1'); h.focus(); } } }
   root.querySelectorAll('.ppq-opt').forEach(function(b){ b.addEventListener('click',function(){
     a['q'+b.getAttribute('data-q')]=b.getAttribute('data-p');
     if(b.getAttribute('data-q')==='1'){ show(2); return; }
@@ -425,19 +420,25 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
   document.getElementById('ppq-form').addEventListener('submit',function(e){
     e.preventDefault();
     var em=document.getElementById('ppq-email').value.trim(), err=document.getElementById('ppq-err');
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){ err.style.display='block'; return; } err.style.display='none';
+    var ok=document.getElementById('ppq-ok');
+    function bad(t,el){ err.textContent=t; err.style.display='block'; el.setAttribute('aria-invalid','true'); el.focus(); }
+    document.getElementById('ppq-email').removeAttribute('aria-invalid'); ok.removeAttribute('aria-invalid');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){ bad('Please enter a valid email address.',document.getElementById('ppq-email')); return; }
+    if(!ok.checked){ bad('Please tick the first box to agree.',ok); return; }
+    err.style.display='none';
     var fd=new FormData();
     fd.append('fields[email]',em);
     fd.append('fields[quiz_dominant_pattern]',a.q1);
     fd.append('fields[quiz_secondary_pattern]',a.q2===a.q1?'':a.q2);
     fd.append('fields[quiz_challenge_description]',document.getElementById('ppq-moment').value.trim());
+    fd.append('fields[quiz_newsletter]',document.getElementById('ppq-news').checked?'yes':'no');
     fd.append('ml-submit','1'); fd.append('anticsrf','true');
     var btn=this.querySelector('button[type=submit]'); btn.disabled=true; btn.textContent='Sending...';
     fetch('https://assets.mailerlite.com/jsonp/2403360/forms/207326566273779691/subscribe',{method:'POST',body:fd,mode:'no-cors'})
-      .then(function(){ show(4); if(window.gtag){gtag('event','quiz_submit',{pattern:a.q1});} })
+      .then(function(){ show(4); if(window.gtag){gtag('event','quiz_submit');} })
       .catch(function(){ btn.disabled=false; btn.textContent='Send my result'; err.textContent='Something went wrong. Please try again or use the Email me link at the bottom of the page.'; err.style.display='block'; });
   });
-  show(1);
+  show(1); started=true;
 })();
 </script>
 </section>
@@ -455,6 +456,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
   </div>
 </section>
 
+</main>
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-inner">
@@ -470,18 +472,23 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
           <a href="/book-an-appointment/" class="footer-book">Make an appointment</a>
           
         </div>
-        <div class="footer-newsletter">
-          <h5>Join the newsletter</h5>
+        <div class="footer-newsletter" id="newsletter">
+          <h5 role="heading" aria-level="2">Join the newsletter</h5>
           <p>Tools and insights for performing under pressure.</p>
-          <!-- hFw8Wc is an EMBEDDED MailerLite form, not a pop-up (verified in MailerLite 27 Aug 2026:
-               the account has zero pop-ups), so ml('show') never opened anything. The form now renders
-               inline here once marketing consent releases the MailerLite script. -->
-          <div class="ml-embedded" data-form="hFw8Wc"></div>
-          <button type="button" class="btn btn-cream ml-onclick-form" id="footer-subscribe-fallback" onclick="peloquinNewsletter()">Subscribe</button>
+          <!-- Own form, no tracking script. Posts straight to the MailerLite form "Website newsletter sign up"
+               (191703618877916382), which has double opt-in switched on. -->
+          <form class="nl-form" novalidate>
+            <label for="nl-email">Email</label>
+            <input type="email" id="nl-email" name="email" autocomplete="email" required aria-describedby="nl-msg">
+            <span class="nl-trap" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></span>
+            <label class="nl-check"><input type="checkbox" id="nl-ok" required aria-describedby="nl-msg"> <span>Yes, send me the newsletter by email. I can unsubscribe any time. <a href="/privacy-policy/">Privacy Policy</a></span></label>
+            <button type="submit" class="btn btn-cream">Subscribe</button>
+            <p class="nl-msg" id="nl-msg" role="status"></p>
+          </form>
         </div>
       </div>
       <div class="footer-col">
-        <h5>Services</h5>
+        <h5 role="heading" aria-level="2">Services</h5>
         <ul>
           <li><a href="/executive-presence-influence/">Executive Presence, Influence &amp; Communication</a></li>
           <li><a href="/career-accelerator/">Career Coaching &amp; Accelerator</a></li>
@@ -492,7 +499,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
         </ul>
       </div>
       <div class="footer-col">
-        <h5>Methods</h5>
+        <h5 role="heading" aria-level="2">Methods</h5>
         <ul>
           <li><a href="/somatic-coaching/">Somatic Coaching</a></li>
           <li><a href="/somatic-experiencing/">Somatic Experiencing</a></li>
@@ -500,7 +507,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
         </ul>
       </div>
       <div class="footer-col">
-        <h5>More</h5>
+        <h5 role="heading" aria-level="2">More</h5>
         <ul>
           <li><a href="/about/">About Catherine</a></li>
           <li><a href="/keynote-speaking/">Keynote Speaking</a></li>
@@ -514,8 +521,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     </div>
     <div class="footer-bottom">
       <span>&copy; 2026 Peloquin Consulting &amp; Coaching. All rights reserved.</span>
-      <a href="/privacy-policy/" style="color:inherit;">Privacy Policy</a>
-      
+      <nav class="footer-legal" aria-label="Legal"><a href="/privacy-policy/">Privacy Policy</a><a href="/cookie-policy/">Cookie Policy</a></nav>
     </div>
   </div>
 </footer>
@@ -523,30 +529,29 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 
 
 <script>
-// Newsletter, consent-aware (2026-08-26, reworked 2026-08-27). Complianz blocks the MailerLite
-// universal script until the visitor accepts marketing cookies; until then the embedded form
-// cannot render and ml() is undefined. Rules: form rendered -> scroll to it and focus the email
-// field; not rendered -> re-open the cookie banner, then wait (up to 60 s) for consent to release
-// the script and the form to appear. The fallback Subscribe button hides itself once the form exists.
-function peloquinNewsletterForm(){ return document.querySelector('.footer-newsletter .ml-embedded form'); }
-function peloquinNewsletterFocus(){
-  var f = peloquinNewsletterForm(); if (!f) return false;
-  var b = document.getElementById('footer-subscribe-fallback'); if (b) b.style.display = 'none';
-  f.scrollIntoView({behavior:'smooth', block:'center'});
-  var e = f.querySelector('input[type=email]'); if (e) setTimeout(function(){ e.focus(); }, 500);
-  return true;
-}
-function peloquinNewsletter(){
-  if (peloquinNewsletterFocus()) return;
-  if (typeof window.cmplz_set_banner_status === 'function') { window.cmplz_set_banner_status('show'); }
-  var tries = 0, t = setInterval(function(){
-    if (peloquinNewsletterFocus() || ++tries > 120) { clearInterval(t); }
-  }, 500);
-}
-(function(){ var n = 0, t = setInterval(function(){
-  if (peloquinNewsletterForm()) { var b = document.getElementById('footer-subscribe-fallback'); if (b) b.style.display = 'none'; clearInterval(t); }
-  else if (++n > 40) { clearInterval(t); }
-}, 500); })();
+// Newsletter form and phone menu (legal and accessibility update, December 2026)
+(function(){
+  var f=document.querySelector('.nl-form');
+  if(f){ f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var em=f.querySelector('#nl-email'), ok=f.querySelector('#nl-ok'), msg=f.querySelector('#nl-msg'), btn=f.querySelector('button');
+    em.removeAttribute('aria-invalid'); ok.removeAttribute('aria-invalid');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim())){ msg.textContent='Please enter a valid email address.'; em.setAttribute('aria-invalid','true'); em.focus(); return; }
+    if(!ok.checked){ msg.textContent='Please tick the box to agree.'; ok.setAttribute('aria-invalid','true'); ok.focus(); return; }
+    if(f.website.value){ return; }
+    var fd=new FormData(); fd.append('fields[email]',em.value.trim()); fd.append('ml-submit','1'); fd.append('anticsrf','true');
+    btn.disabled=true; msg.textContent='Sending...';
+    fetch('https://assets.mailerlite.com/jsonp/2403360/forms/191703618877916382/subscribe',{method:'POST',body:fd,mode:'no-cors'})
+      .then(function(){ f.reset(); msg.textContent='Almost done. Please confirm in the email I just sent you.'; })
+      .catch(function(){ msg.textContent='Something went wrong. Please try again.'; })
+      .then(function(){ btn.disabled=false; });
+  }); }
+  var t=document.querySelector('.nav-toggle'); if(!t) return;
+  var nav=t.closest('nav'), links=nav.querySelector('.nav-links');
+  function set(open){ nav.classList.toggle('menu-open',open); links.classList.toggle('open',open); t.setAttribute('aria-expanded',open); t.setAttribute('aria-label',open?'Close menu':'Open menu'); }
+  t.addEventListener('click',function(){ var open=!nav.classList.contains('menu-open'); set(open); if(open){ var a=links.querySelector('a'); if(a) a.focus(); } });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&nav.classList.contains('menu-open')){ set(false); t.focus(); } });
+})();
 </script>
 <script>
 (function() {
@@ -585,7 +590,7 @@ function peloquinNewsletter(){
 
 	<div class="cmplz-divider cmplz-divider-header"></div>
 	<div class="cmplz-body">
-		<div class="cmplz-message" id="cmplz-message-1-optin">To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions.</div>
+		<div class="cmplz-message" id="cmplz-message-1-optin">With your OK, this site uses Google Analytics to count visits and see which pages help. No advertising cookies. If you choose Deny, everything still works. You can change your choice any time with the Manage consent button at the bottom of the page.</div>
 		<!-- categories start -->
 		<div class="cmplz-categories">
 			<div class="cmplz-category cmplz-functional">
@@ -757,7 +762,7 @@ function peloquinNewsletter(){
 				} )();
 			</script>
 			<script id="cmplz-cookiebanner-js-extra">
-var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies":[],"block_ajax_content":"","banner_version":"22","version":"7.5.9","store_consent":"","do_not_track_enabled":"","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"https://catherinepeloquin.com/wp-json/complianz/v1/","locale":"lang=en&locale=en_US","set_cookies_on_root":"","cookie_domain":"","current_policy_id":"34","cookie_path":"/","categories":{"statistics":"statistics","marketing":"marketing"},"tcf_active":"","placeholdertext":"Click to accept {category} cookies and enable this content","css_file":"https://catherinepeloquin.com/wp-content/uploads/complianz/css/banner-1-optin.css?v=22","page_links":{"eu":{"cookie-statement":{"title":"","url":"https://catherinepeloquin.com/"},"privacy-statement":{"title":"Privacy Statement","url":"https://catherinepeloquin.com/privacy-policy/"}}},"tm_categories":"","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Click to accept {category} cookies and enable this content","iapi_nav":"fallback","is_cookiepolicy_page":""};
+var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies":[],"block_ajax_content":"","banner_version":"22","version":"7.5.9","store_consent":"","do_not_track_enabled":"","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"https://catherinepeloquin.com/wp-json/complianz/v1/","locale":"lang=en&locale=en_US","set_cookies_on_root":"","cookie_domain":"","current_policy_id":"34","cookie_path":"/","categories":{"statistics":"statistics","marketing":"marketing"},"tcf_active":"","placeholdertext":"Click to accept {category} cookies and enable this content","css_file":"https://catherinepeloquin.com/wp-content/uploads/complianz/css/banner-1-optin.css?v=22","page_links":{"eu":{"cookie-statement":{"title":"Cookie Policy","url":"https://catherinepeloquin.com/cookie-policy/"},"privacy-statement":{"title":"Privacy Policy","url":"https://catherinepeloquin.com/privacy-policy/"}}},"tm_categories":"","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Click to accept {category} cookies and enable this content","iapi_nav":"fallback","is_cookiepolicy_page":""};
 //# sourceURL=cmplz-cookiebanner-js-extra
 </script>
 <script defer id="cmplz-cookiebanner-js" src="/wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js"></script>

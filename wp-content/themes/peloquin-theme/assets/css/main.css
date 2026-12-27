@@ -1728,3 +1728,49 @@ body { font-size: 17px; }
 
 /* Phone menu: appointment button full width under the logo row (was cut off at the right edge) */
 @media (max-width: 1000px) { .site-header .nav-inner.menu-open { flex-wrap: wrap; height: auto; } .site-header .nav-inner.menu-open .nav-logo { height: 72px; display: flex; align-items: center; } .site-header .nav-inner.menu-open .nav-book { flex: 1 0 100%; width: 100%; margin: 0 0 14px; } .site-header .nav-inner.menu-open .nav-links .sub-menu a { white-space: normal; } }
+
+/* ============================================================
+   Accessibility and legal pages (December 2026)
+   Text contrast at least 4.5 to 1 (WCAG 2.2 AA), visible keyboard focus.
+   ============================================================ */
+:root { --ink-5: #666666; }
+.skip-link { position: absolute; left: -9999px; top: 0; z-index: 10000; background: #fff; color: var(--green-900); padding: 12px 18px; font-weight: 600; }
+.skip-link:focus { left: 8px; top: 8px; }
+#main:focus { outline: none; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, [role="button"]:focus-visible { outline: 3px solid var(--green-900); outline-offset: 2px; box-shadow: 0 0 0 6px #fff; }
+.logo-bar-text { color: #666 !important; opacity: 1 !important; }
+.section--green .eyebrow, .section--dark .eyebrow, .page-hero .eyebrow, .hero--solid .eyebrow, .home .hero .eyebrow, .about-text .eyebrow.on-dark { color: var(--sage) !important; }
+.page-hero p, .page-hero .lead, .page-hero .about-text .lead, .page-hero .about-text p, .page-hero .tag { color: #fff !important; }
+.section--gray a:not(.btn), .section--gray .eyebrow { color: var(--green-800); }
+small[style*="opacity"] { opacity: 1 !important; color: #666; }
+.eyebrow[style*="--mint"], .module-card[style*="--deep-green"] p, .two-col [style*="--deep-green"] p { color: #fff !important; }
+.pq-trusted6 { color: #666 !important; }
+.t { color: #666 !important; }
+.card-body .card-link { display: block; padding: 4px 0; }
+.footer-brand p { color: var(--cream) !important; }
+/* Footer: dark enough behind the text from top to bottom */
+.site-footer { background: linear-gradient(168deg, #014b3a 0%, #017d61 100%); }
+.footer-bottom, .footer-bottom a { color: #fff; }
+.footer-bottom { border-top-color: rgba(255,255,255,.3); }
+.footer-legal { display: flex; gap: 8px 20px; flex-wrap: wrap; }
+.footer-legal a { padding: 4px 0; }
+.footer-newsletter h5, .footer-newsletter p, .footer-col h5 { color: var(--cream); }
+.nl-form label { display: block; font-size: .85rem; color: #fff; margin: 0 0 6px; }
+.nl-form input[type=email] { width: 100%; max-width: 280px; box-sizing: border-box; padding: 11px 12px; border: 1px solid #fff; border-radius: 6px; font: inherit; font-size: 1rem; background: #fff; color: var(--charcoal); }
+.nl-form .nl-check { display: flex; gap: 10px; align-items: flex-start; max-width: 300px; line-height: 1.45; margin: 12px 0 14px; }
+.nl-form .nl-check input { flex: 0 0 auto; width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--deep-green); }
+.nl-form .nl-check a { color: #fff; }
+.nl-form .nl-msg { color: #fff; min-height: 1.4em; margin: 10px 0 0; }
+.nl-trap { position: absolute; left: -9999px; }
+/* Cookie banner: Accept in brand green */
+.cmplz-cookiebanner .cmplz-buttons .cmplz-btn.cmplz-accept { background-color: #017d61 !important; border-color: #017d61 !important; }
+.cmplz-cookiebanner .cmplz-links .cmplz-link { color: #017d61 !important; }
+/* Legal pages */
+.legal-text { max-width: 720px; }
+.legal-text h2 { font-size: 1.35rem; margin: 40px 0 12px; }
+.legal-text p, .legal-text li { line-height: 1.65; margin-bottom: 12px; }
+.legal-text ul { padding-left: 22px; margin-bottom: 16px; }
+.legal-table { overflow-x: auto; margin: 0 0 20px; }
+.legal-text table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+.legal-text th, .legal-text td { text-align: left; vertical-align: top; border: 1px solid var(--line); padding: 10px 12px; line-height: 1.5; }
+.legal-text th { background: var(--sage); }
