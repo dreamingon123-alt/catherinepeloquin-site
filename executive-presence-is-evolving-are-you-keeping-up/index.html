@@ -459,8 +459,9 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     if(f.website.value){ return; }
     var fd=new FormData(); fd.append('fields[email]',em.value.trim()); fd.append('ml-submit','1'); fd.append('anticsrf','true');
     btn.disabled=true; msg.textContent='Sending...';
-    fetch('https://assets.mailerlite.com/jsonp/2403360/forms/191703618877916382/subscribe',{method:'POST',body:fd,mode:'no-cors'})
-      .then(function(){ f.reset(); msg.textContent='Almost done. Please confirm in the email I just sent you.'; })
+    fetch('https://assets.mailerlite.com/jsonp/2403360/forms/191703618877916382/subscribe',{method:'POST',body:fd})
+      .then(function(r){ return r.json(); })
+      .then(function(d){ if(!d.success){ throw new Error('not accepted'); } f.reset(); msg.textContent='Almost done. Please confirm in the email I just sent you.'; })
       .catch(function(){ msg.textContent='Something went wrong. Please try again.'; })
       .then(function(){ btn.disabled=false; });
   }); }
