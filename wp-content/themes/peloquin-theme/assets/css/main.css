@@ -1730,6 +1730,7 @@ body { font-size: 17px; }
 .nav-book, .footer-book { border-radius: 999px; }
 .btn-outline { border: 1.5px solid var(--deep-green); }
 .btn-ghost { border: 1.5px solid rgba(255,255,255,.6); }
+.offering-card .btn { align-self: flex-start; }
 
 /* Phone menu: appointment button full width under the logo row (was cut off at the right edge) */
 @media (max-width: 1000px) { .site-header .nav-inner.menu-open { flex-wrap: wrap; height: auto; } .site-header .nav-inner.menu-open .nav-logo { height: 72px; display: flex; align-items: center; } .site-header .nav-inner.menu-open .nav-book { flex: 1 0 100%; width: 100%; margin: 0 0 14px; } .site-header .nav-inner.menu-open .nav-links .sub-menu a { white-space: normal; } }
