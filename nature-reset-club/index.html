@@ -253,8 +253,8 @@ padding:80px max(40px,calc((100% - 1040px)/2)) 96px;background:linear-gradient(1
 .nrcx .x-quote{margin:0;}
 .nrcx .x-quote blockquote{font-size:1rem;font-style:italic;line-height:1.65;color:var(--ink-3);margin:0 0 16px;padding-bottom:16px;border-bottom:1px solid var(--line);}
 .nrcx .x-quote figcaption{font-size:.9rem;font-weight:700;color:var(--charcoal);}
-.nrcx .x-lead-quote{grid-column:1/-1;}
-.nrcx .x-quote.x-lead-quote blockquote{font-size:1.35rem;}
+.nrcx .x-quotes--two{grid-template-columns:1fr 1fr;gap:80px;margin-top:56px;}
+.nrcx .x-quotes--two .x-quote blockquote{font-size:1.15rem;}
 /* Accreditation, FAQ, closing photo */
 .nrcx .x-accred{background:#fff;padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
 .nrcx .x-accred .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:16px 36px;}
@@ -271,11 +271,11 @@ padding:80px max(40px,calc((100% - 1040px)/2)) 96px;background:linear-gradient(1
 .nrcx .x-close .eyebrow{color:var(--sage);}
 .nrcx .x-close h2{color:#fff;}
 .nrcx .x-close .x-cta{margin-top:28px;}
-@media(min-width:901px){.nrcx .x-wide-quote{grid-column:span 2;}}
+@media(min-width:901px){.nrcx .x-wide-quote{grid-column:1/-1;}}
 @media(max-width:900px){
 .nrcx .x-hero{grid-template-columns:1fr;gap:32px;padding:48px 24px 56px;}
 .nrcx .x-split,.nrcx .x-split--wide,.nrcx .x-quotes{grid-template-columns:1fr;}
-.nrcx .x-split{gap:36px;}.nrcx .x-quotes{gap:28px;}
+.nrcx .x-split{gap:36px;}.nrcx .x-quotes{gap:28px;}.nrcx .x-quotes--two{grid-template-columns:1fr;gap:28px;margin-top:40px;}
 .nrcx .x-vals{grid-template-columns:repeat(2,1fr);}
 .nrcx section:not(.x-hero):not(.x-bar):not(.x-close){padding:64px 0;}
 }
@@ -323,6 +323,10 @@ padding:80px max(40px,calc((100% - 1040px)/2)) 96px;background:linear-gradient(1
 <li>Meet other like-minded people</li>
 </ul>
 </div>
+</div>
+<div class="x-quotes x-quotes--two">
+<figure class="x-quote"><blockquote>&ldquo;I feel less anxious. I feel I can go at my own pace.&rdquo;</blockquote><figcaption>IT Director, Zurich</figcaption></figure>
+<figure class="x-quote"><blockquote>&ldquo;I keep coming back because the forest bathing always reveals something new to me every time. It also brings me to a deep sense of calm that lasts me for days.&rdquo;</blockquote><figcaption>Retiree, Basel</figcaption></figure>
 </div>
 </div>
 </section>
@@ -460,9 +464,7 @@ padding:80px max(40px,calc((100% - 1040px)/2)) 96px;background:linear-gradient(1
     <span class="eyebrow">Voices</span>
     <h2>What people say&nbsp;afterwards.</h2>
     <div class="x-quotes">
-          <figure class="x-quote x-lead-quote"><blockquote>&ldquo;I feel less anxious. I feel I can go at my own pace.&rdquo;</blockquote><figcaption>IT Director, Zurich</figcaption></figure>
           <figure class="x-quote"><blockquote>&ldquo;A place where you reconnect with nature and the people around you. I wanted to get out of my head, and it worked. I feel my heart again.&rdquo;</blockquote><figcaption>Founder, Cham</figcaption></figure>
-          <figure class="x-quote"><blockquote>&ldquo;I keep coming back because the forest bathing always reveals something new to me every time. It also brings me to a deep sense of calm that lasts me for days.&rdquo;</blockquote><figcaption>Retiree, Basel</figcaption></figure>
           <figure class="x-quote"><blockquote>&ldquo;I took one of the nature practices you shared with our team home to my children. It was powerful to see how nature connected the team and how I rediscovered this connection with my family.&rdquo;</blockquote><figcaption>Human Resources Business Partner, Basel</figcaption></figure>
           <figure class="x-quote"><blockquote>&ldquo;I added the practice of the senses to my morning routine and it makes a difference. I am feeling more awake and more grounded.&rdquo;</blockquote><figcaption>Corporate Trainer, Zurich</figcaption></figure>
           <figure class="x-quote"><blockquote>&ldquo;The time in nature brought me back to my roots. It helped me understand how much I miss that.&rdquo;</blockquote><figcaption>Marketing Director, Lausanne</figcaption></figure>
