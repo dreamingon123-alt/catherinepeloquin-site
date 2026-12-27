@@ -227,7 +227,8 @@ padding:80px max(40px,calc((100% - 1040px)/2)) 96px;background:linear-gradient(1
 .nrcx .x-price{font-weight:800;font-size:2.1rem;line-height:1;color:var(--deep-green);letter-spacing:-.03em;margin:2px 0 4px;}
 .nrcx .x-foot{margin-top:26px;}
 .nrcx .x-whats{margin-top:32px;text-align:center;}
-.nrcx .x-whats a{display:inline-block;font-weight:700;}
+.nrcx .x-join{background:none;border:0;padding:4px 0;font:inherit;font-weight:700;color:var(--deep-green);text-decoration:underline;text-underline-offset:3px;cursor:pointer;}
+.nrcx .x-small:empty{display:none;}
 .nrcx .x-whats .x-small{font-size:.85rem;margin-top:12px;}
 /* Dates */
 .nrcx .x-dates{list-style:none;padding:0;margin:20px 0 0;border-top:1px solid var(--line);}
@@ -285,8 +286,8 @@ padding:80px max(40px,calc((100% - 1040px)/2)) 96px;background:linear-gradient(1
 <img fetchpriority="high" decoding="async" src="../wp-content/uploads/nrc-hero-group-wide.jpg" alt="A Nature Reset group sitting together in a circle on the forest floor near Zug" width="1068" height="1600">
 <div class="wrap">
 <span class="eyebrow">Nature Reset Zug</span>
-<h1>A fun way to slow down in&nbsp;nature.</h1>
-<p>Guided time outdoors near Zug. Leave the busy week behind, explore with all your senses and enjoy nature with&nbsp;others.</p>
+<h1>Wired and tired? Reset the lazy&nbsp;way.</h1>
+<p>It&rsquo;s not exercise. You sit, stand and explore nature near Zug with all your senses, at your own pace. For anyone tired of overthinking or stressed on a&nbsp;Sunday.</p>
 <div class="x-cta">
 <a class="btn btn-cream" href="#join">See dates and register</a>
 </div>
@@ -308,13 +309,13 @@ padding:80px max(40px,calc((100% - 1040px)/2)) 96px;background:linear-gradient(1
 <div class="x-split">
 <div>
 <span class="eyebrow">Who is this for?</span>
-<h2>Some people come to switch off. Some come for&nbsp;fun.</h2>
+<h2>An easy way to recover from a stressful&nbsp;week.</h2>
 </div>
 <div>
 <ul class="x-list" style="margin-top:0">
+<li>Your week is over and your head keeps going</li>
+<li>You need rest, and a workout is the last thing you want</li>
 <li>You love nature and want more time in it</li>
-<li>You want to try something new with other people</li>
-<li>Your head is full and you want a break</li>
 </ul>
 <p style="margin-top:22px;">Nature Reset is a guided group experience outdoors in the Zug area, led by Catherine Peloquin, nervous system regulation specialist and certified nature and forest therapy guide.</p>
 </div>
@@ -411,7 +412,7 @@ padding:80px max(40px,calc((100% - 1040px)/2)) 96px;background:linear-gradient(1
 <div>
 <span class="eyebrow">How we are together</span>
 <h2>Curiosity. Listening. Respect.</h2>
-<p class="x-lead">We want every Nature Reset to be welcoming, inclusive and human.</p>
+<p class="x-lead">A low-pressure way to connect with others in nature.</p>
 </div>
 </div>
 </div>
@@ -441,7 +442,7 @@ padding:80px max(40px,calc((100% - 1040px)/2)) 96px;background:linear-gradient(1
 </div>
 </div>
 </div>
-<div class="wrap x-whats"><p>Not ready to register? Join the WhatsApp group and hear about dates as they land.</p><a href="#" data-pq="aNDdSVUZGtmcXlkRvNWNS1GSNxEaG9SbvNmLwBXYzRXYodnL0FGaj9yL6MHc0RHa" target="_blank" rel="noopener">Join the WhatsApp group</a><p class="x-small">Everyone in a WhatsApp group can see everyone else&rsquo;s phone number.</p></div>
+<div class="wrap x-whats"><p>Not ready to register? Join the WhatsApp group and hear about dates as they land.</p><button type="button" class="x-join" id="nr-join">Join the WhatsApp group</button><p class="x-small" id="nr-join-msg" role="status"></p><p class="x-small">Everyone in a WhatsApp group can see everyone else&rsquo;s phone number.</p></div>
 </section>
 <!-- ============ WHY CATHERINE ============ -->
 
@@ -456,7 +457,6 @@ padding:80px max(40px,calc((100% - 1040px)/2)) 96px;background:linear-gradient(1
 <ul class="x-list x-list--tight">
 <li>10+ years guiding groups in nature</li>
 <li>Founder, Forest Bathing Switzerland</li>
-<li>Listed with MySwitzerland and Swiss Activities</li>
 <li>Nervous system regulation specialist</li>
 <li>Somatic and body-based practitioner</li>
 </ul>
@@ -503,6 +503,20 @@ padding:80px max(40px,calc((100% - 1040px)/2)) 96px;background:linear-gradient(1
 </div>
 </div>
 </section>
+<script>
+// WhatsApp group: the invite is not in the page as a link or as readable text. It is put together only
+// after a real click or key press from a person who has been on the page for a moment. Keeps out simple bots.
+(function(){
+  var b=document.getElementById('nr-join'),m=document.getElementById('nr-join-msg'),d=[99,68,127,119,9,37,29,99,62,11,109,123,110,50,44,8,48,25,49,94,2,98],t=Date.now();
+  if(!b) return;
+  b.addEventListener('click',function(e){
+    if(!e.isTrusted||navigator.webdriver||Date.now()-t<2000){m.textContent='Please try again in a moment, in your normal browser.';return;}
+    m.textContent='';
+    var c=d.map(function(x,i){return String.fromCharCode(x^(37+i*7%64));}).join('');
+    window.open(['https:/','chat.whatsapp'+'.com',c].join('/'),'_blank','noopener');
+  });
+})();
+</script>
 </main>
 
 <footer class="site-footer">
